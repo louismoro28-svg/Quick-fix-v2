@@ -1,0 +1,18 @@
+[
+  {
+    "game": "NY win4",
+    "hot_number": 1,
+    "mirror_number": 6,
+    "model_accuracy": 0.71,
+    "predictions": [
+      {
+        "combo": "1234",
+        "final_score": 0.91
+      },
+      {
+        "combo": "4321",
+        "final_score": 0.77
+      }
+    ]
+  }
+]

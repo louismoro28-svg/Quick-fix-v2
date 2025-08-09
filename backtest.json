@@ -1,0 +1,32 @@
+{
+  "hit_data": [
+    {
+      "date": "2024-07-01",
+      "game": "NY win4",
+      "hits": 3,
+      "predictions": 20,
+      "hit_rate": 15.0
+    },
+    {
+      "date": "2024-07-02",
+      "game": "NY play3",
+      "hits": 2,
+      "predictions": 20,
+      "hit_rate": 10.0
+    },
+    {
+      "date": "2024-07-03",
+      "game": "Mega Millions",
+      "hits": 0,
+      "predictions": 5,
+      "hit_rate": 0.0
+    },
+    {
+      "date": "2024-07-04",
+      "game": "Powerball",
+      "hits": 1,
+      "predictions": 5,
+      "hit_rate": 20.0
+    }
+  ]
+}

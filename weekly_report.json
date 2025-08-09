@@ -1,0 +1,24 @@
+{
+  "report_data": [
+    {
+      "game": "NY win4",
+      "hits": 12,
+      "hit_rate": 0.34
+    },
+    {
+      "game": "NY play3",
+      "hits": 9,
+      "hit_rate": 0.42
+    },
+    {
+      "game": "Mega Millions",
+      "hits": 1,
+      "hit_rate": 0.05
+    },
+    {
+      "game": "Powerball",
+      "hits": 2,
+      "hit_rate": 0.08
+    }
+  ]
+}
